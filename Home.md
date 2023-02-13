@@ -1,3 +1,10 @@
-## Functioneel ontwerp
+## Voorbeeld Examen wiki!
+Hier vind je de links naar de volgende producten:
 
-In je functional design beschrijf je hoe jullie product functioneel gaat werken. Naast beschrijvende teksten maak je bijvoorbeeld ook Activity Diagram(s), 1 page designs en eventueel sheets waarin duidelijk wordt hoe dingen moeten functioneren. Zorg dat je alles zodanig omschrijft dat iedereen die het lees kan begrijpen hoe de game werkt.
+[Functioneel Ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Functioneel-Ontwerp)
+[Technisch ontwerp van de game](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Technisch-Ontwerp)
+[Code Conventions voor het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Code-Conventions)
+[Pipeline van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Pipeline)
+[Gitflow van het project](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Gitflow)
+[Notulen](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Notulen)
+[Agile planning](https://github.com/erwinhenraat/VoorbeeldExamenRepo/wiki/Agile-Planning)
