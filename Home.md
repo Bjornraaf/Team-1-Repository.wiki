@@ -1,4 +1,4 @@
-## Voorbeeld Examen wiki!
+# Wiki Team 1 Repository
 Hier vind je de links naar de volgende producten:
 
 * [Functioneel Ontwerp van de game](https://github.com/Bjornraaf/Team-1-Repository/wiki/Functioneel-Ontwerp)
