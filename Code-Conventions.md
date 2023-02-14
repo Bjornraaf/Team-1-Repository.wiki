@@ -1,6 +1,8 @@
 # Class Organization
 Classes should be organized with the reader in mind rather than the writer. Since most readers will be using the public interface of the class.<br><br>
-Source files should contain only one public type, although multiple internal classes are allowed.<br><br>
+Source files should contain only one public type, although multiple internal classes are allowed.
+<br><br>
+
 Source files should be given the name of the public class in the file.<br><br>
 Organize namespaces with a clearly defined structure,<br><br>
 Class members should be alphabetized, and grouped into sections:
