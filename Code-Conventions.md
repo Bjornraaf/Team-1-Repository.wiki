@@ -1,8 +1,8 @@
 # Class Organization
-Classes should be organized with the reader in mind rather than the writer. Since most readers will be using the public interface of the class
-Source files should contain only one public type, although multiple internal classes are allowed.
-Source files should be given the name of the public class in the file.
-Organize namespaces with a clearly defined structure,
+Classes should be organized with the reader in mind rather than the writer. Since most readers will be using the public interface of the class.<br><br>
+Source files should contain only one public type, although multiple internal classes are allowed.<br><br>
+Source files should be given the name of the public class in the file.<br><br>
+Organize namespaces with a clearly defined structure,<br><br>
 Class members should be alphabetized, and grouped into sections:
 * Constant Fields
 * Static Fields
@@ -15,11 +15,12 @@ Class members should be alphabetized, and grouped into sections:
 * Private Methods
 ## Nested types
 Within each of these groups order by access:
-public
-serializedFields
-internal
-protected
-private
+* public
+* serializedFields
+* internal
+* protected
+* private<br>
+
 The only exception is serialized or public UnityEvent which should always be declared under everything else. this is to make the inspector more organized.
 ```namespace ProjectName
 {
@@ -65,12 +66,10 @@ The only exception is serialized or public UnityEvent which should always be dec
     }
 }
 ```
-## Scripting Templates
-To save some time you can overwrite Unity's default script template with your own to automatically setup the namespace and regions etc. See this Unity  article to learn how.
-
 ## Namespace
 Use a namespace to ensure your scoping of classes/enum/interface/etc won't conflict with existing ones from other namespaces or the global namespace. The project should at minimum use the projects name for the Namespace to prevent conflicts with any imported Third Party assets.
-All Public Functions Should Have A Summary
+
+## All Public Functions Should Have A Summary
 Simply, any function that has an access modifier of Public should have its summary filled out.
 ```/// <summary>
 /// Fire a gun
@@ -78,22 +77,30 @@ Simply, any function that has an access modifier of Public should have its summa
 public void Fire()
 {
 // Fire the gun.
-}```
+}
+```
 
 ## Commenting
-Comments should be used to describe intention, algorithmic overview, and/or logical flow. It would be ideal if from reading the comments alone someone other than the author could understand a function’s intended behavior and general operation.
+Comments should be used to describe intention, algorithmic overview, and/or logical flow. It would be ideal if from reading the comments alone someone other than the author could understand a function’s intended behavior and general operation.<br><br>
+
 While there are no minimum comment requirements and certainly some very small routines need no commenting at all, it is hoped that most routines will have comments reflecting the programmer’s intent and approach.
-##Comment style
-Place the comment on a separate line, not at the end of a line of code.
-Begin comment text with an uppercase letter.
-End comment text with a period.
-Insert one space between the comment delimiter (//) and the comment text, as shown in the following example.
-The // (two slashes) style of comment tags should be used in most situations. Where ever possible, place comments above the code instead of beside it. Here are some examples:
-        // Sample comment above a variable.
-        private int _myInt = 5;
+
+## Comment style
+Place the comment on a separate line, not at the end of a line of code.<br><br>
+
+Begin comment text with an uppercase letter.<br><br>
+
+End comment text with a period.<br><br>
+
+Insert one space between the comment delimiter (//) and the comment text, as shown in the following example.<br><br>
+
+The // (two slashes) style of comment tags should be used in most situations. Where ever possible, place comments above the code instead of beside it. Here are some examples:  
+        ```// Sample comment above a variable.
+        private int _myInt = 5;```
+
 ## Spacing
-Do use a single space after a comma between function arguments.
+* Do use a single space after a comma between function arguments.
 Example: Console.In.Read(myChar, 0, 1);
-Do not use a space after the parenthesis and function arguments.
-Do not use spaces between a function name and parenthesis.
-Do not use spaces inside brackets.
+* Do not use a space after the parenthesis and function arguments.
+* Do not use spaces between a function name and parenthesis.
+* Do not use spaces inside brackets.
