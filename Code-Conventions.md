@@ -106,7 +106,7 @@ Example: Console.In.Read(myChar, 0, 1);
 * Do not use spaces inside brackets.
 
 # Naming Conventions
-## Functions
+##Functions
 This section describes how you should author functions, events, and event dispatchers. Everything that applies to functions also applies to events, unless otherwise noted.<br<br>
 
 ## Function Naming
