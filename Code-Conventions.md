@@ -123,7 +123,7 @@ These questions and more can all be answered when functions are named appropriat
 <br><br>
 
 All Functions Should Be Verbs All functions and events perform some form of action, whether its getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should also have some context as to what they are doing.
-Good examples:
+### Good examples:
 * Fire - Good example if in a Character / Weapon class, as it has context. Bad if in a Barrel / Grass / any ambiguous class.
 * Jump - Good example if in a Character class, otherwise, needs context.
 * Explode
@@ -204,6 +204,7 @@ All of these variables are named redundantly. It is implied that the variable is
 * Name
 * Skills
 * Skin
+
 ### Variable Access Level
 In C#, variables have a concept of access level. Public means any code outside the class can access the variable. Protected means only the class and any child classes can access this variable internally. Private means only this class and no child classes can access this variable. Variables should only be made public if necessary.
 <br><br>
@@ -231,35 +232,50 @@ Unless it is known that a variable should only be accessed within the class it i
 
 ### Do Not use Hungarian notation
 Do not use Hungarian notation or any other type identification in identifiers
-// Correct
+```// Correct
 int counter;
 string name;
 ​
 // Avoid
 int iCounter;
-string strName;
-Variables accessible in the Editor
-Tooltips
+string strName;```
+
+## Variables accessible in the Editor
+### Tooltips
 All  variables should have a description in their [Tooltip] fields that explains how changing this value affects the behavior of the script.
-Variable Slider And Value Ranges
+### Variable Slider And Value Ranges
 All  variables should make use of slider and value ranges if there is ever a value that a variable should not be set to.
+<br><br>
+
 Example: A script that generates fence posts might have an editable variable named PostsCount and a value of -1 would not make any sense. Use the range fields [Range(min, max)] to mark 0 as a minimum.
+<br><br>
+
 If an editable variable is used in a Construction Script, it should have a reasonable Slider Range defined so that someone can not accidentally assign it a large value that could crash the editor.
+<br><br>
+
 A Value Range only needs to be defined if the bounds of a value are known. While a Slider Range prevents accidental large number inputs, an undefined Value Range allows a user to specify a value outside the Slider Range that may be considered 'dangerous' but still valid.
-Variable Types
-Booleans
-Boolean Prefix
+
+## Variable Types
+### Booleans
+### Boolean Prefix
+
 All booleans should be named in PascalCase but prefixed with a verb.
+<br><br>
 Example: Use isDead and hasItem, not Dead and Item.
-Boolean Names
+
+### Boolean Names
 All booleans should be named as descriptive adjectives when possible if representing general information.
+<br><br>
 Try to not use verbs such as isRunning. Verbs tend to lead to complex states.
-Boolean Complex States
+
+### Boolean Complex States
 Do not use booleans to represent complex and/or dependent states. This makes state adding and removing complex and no longer easily readable. Use an enumeration instead.
+<br><br>
 Example: When defining a weapon, do not use isReloading and isEquipping if a weapon can't be both reloading and equipping. Define an enumeration named WeaponState and use a variable with this type named WeaponState instead. This makes it far easier to add new states to weapons.
+<br><br>
 Enums Enums use PascalCase and use singular names for enums and their values. Exception: bit field enums should be plural. Enums can be placed outside the class space to provide global access.
 Example:
-public enum WeaponType
+```public enum WeaponType
 {
 Knife,
 Gun
@@ -273,10 +289,13 @@ None = 0,
 Top = 1,
 }
 ​
-public WeaponType Weapon
-Arrays
+public WeaponType Weapon```
+
+##Arrays
 Arrays follow the same naming rules as above, but should be named as a plural noun.
+<br><br>
 Example: Use Targets, Hats, and EnemyPlayers, not TargetList, HatArray, EnemyPlayerArray.
-Interfaces
+## Interfaces
 Interfaces are led with a capital I then followed with PascalCase.
+<br><br>
 Example: public interface ICanEat { }
