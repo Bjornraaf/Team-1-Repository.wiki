@@ -108,6 +108,37 @@ Example: Console.In.Read(myChar, 0, 1);
 * Do not use spaces inside brackets.
 
 # Naming Conventions
+## Art
+Make folders for assets that have dependencies as such:
+
+-Scenes
+-Scripts
+-Art
+-Characters
+-Props
+	-Environment
+		-Trees
+			-OakTree
+			-PineTree
+				PineTree
+				PineTree_Mat
+				PineTree_Tx
+				PineTree_TxN
+				PineTree_TxM
+			OakTree_Pref
+			PineTree_Pref
+		-Rocks
+		-Foliage
+	
+
+Use suffixes for:
+
+Materials:	_Mat
+Textures:	_Tx
+Normal Maps:	_TxN
+Mask Maps:	_TxM
+Prefabs:	_Pref
+
 ## Functions
 This section describes how you should author functions, events, and event dispatchers. Everything that applies to functions also applies to events, unless otherwise noted.<br<br>
 
