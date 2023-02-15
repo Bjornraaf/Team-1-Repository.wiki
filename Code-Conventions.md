@@ -111,32 +111,36 @@ Example: Console.In.Read(myChar, 0, 1);
 ## Art
 Make folders for assets that have dependencies as such:
 
--Scenes
--Scripts
--Art
--Characters
--Props
-	-Environment
-		-Trees
-			-OakTree
-			-PineTree
-				PineTree
-				PineTree_Mat
-				PineTree_Tx
-				PineTree_TxN
-				PineTree_TxM
-			OakTree_Pref
-			PineTree_Pref
-		-Rocks
-		-Foliage
+* Scenes
+* Scripts
+* Art
+* Characters
+* Props
+	* Environment
+		* Trees
+			* OakTree
+			* PineTree
+				* PineTree
+				* PineTree_Mat
+				* PineTree_Tx
+				* PineTree_TxN
+				* PineTree_TxM
+			* OakTree_Pref
+			* PineTree_Pref
+		* Rocks
+		* Foliage
 	
 
 Use suffixes for:
 
 Materials:	_Mat
+<br>
 Textures:	_Tx
+<br>
 Normal Maps:	_TxN
+<br>
 Mask Maps:	_TxM
+<br>
 Prefabs:	_Pref
 
 ## Functions
