@@ -291,11 +291,11 @@ Top = 1,
 ​
 public WeaponType Weapon```
 
-##Arrays
+## Arrays
 Arrays follow the same naming rules as above, but should be named as a plural noun.
 <br><br>
-Example: Use Targets, Hats, and EnemyPlayers, not TargetList, HatArray, EnemyPlayerArray.
+Example: Use ```Targets```, ```Hats```, and ```EnemyPlayers```, not ```TargetList```, ```HatArray```, ```EnemyPlayerArray```.
 ## Interfaces
 Interfaces are led with a capital I then followed with PascalCase.
 <br><br>
-Example: public interface ICanEat { }
+Example: ```public interface ICanEat { }```
