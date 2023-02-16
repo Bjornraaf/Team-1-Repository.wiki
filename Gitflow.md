@@ -14,7 +14,7 @@ Maintenance or ```“hotfix”``` branches are used to quickly patch issues. ```
 <br><br>
 Having a dedicated line of development for bug fixes lets your team address issues without interrupting the rest of the workflow or waiting for the next release cycle.
 
-## The overall flow of Gitflow is:
+### The overall flow of Gitflow is:
 
 1. A ```develop``` branch is created from ```main```.
 2. Feature branches are created from ```develop```.
