@@ -12,7 +12,7 @@ There should be only one ```art``` branch that the artist are able to work in. T
 ## Hotfix branches
 Maintenance or ```“hotfix”``` branches are used to quickly patch issues. ```Hotfix``` branches are a lot like ```feature``` branches except they're based on ```main``` instead of develop. This is the only branch that should fork directly off of ```main```. As soon as the fix is complete, it should be merged into ```main``` and ```develop```.
 <br><br>
-Having a dedicated line of development for bug fixes lets your team address issues without interrupting the rest of the workflow or waiting for the next release cycle. You can think of maintenance branches as ad hoc release branches that work directly with ```main```. A hotfix branch can be created using the following
+Having a dedicated line of development for bug fixes lets your team address issues without interrupting the rest of the workflow or waiting for the next release cycle.
 
 ## The overall flow of Gitflow is:
 
