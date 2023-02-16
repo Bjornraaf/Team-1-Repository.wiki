@@ -1,4 +1,3 @@
-# Agile Planning
 
 ## Trello Link
 
