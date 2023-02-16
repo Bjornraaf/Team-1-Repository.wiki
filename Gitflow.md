@@ -1,7 +1,7 @@
 # Gitflow
 
 ## Pull requests
-Pull requests should be checked by the lead developer(Bjorn) and have to have a message saying if the branch can or cannot be deleted. If the lead developer needs a pull request checked or happens to be sick the task of checking goes to the Colead developer(Patryk). 
+Pull requests should be checked by the Lead developer(Bjorn) and have to have a message saying if the branch can or cannot be deleted. If the lead developer needs a pull request checked or happens to be sick the task of checking goes to the Colead developer(Patryk). 
 
 ## Feature branches
 Each new ```feature``` should reside in its own branch, which can be pushed to the central repository for backup/collaboration. But, instead of branching off of ```main```, feature branches use ```develop``` as their parent branch. When a feature is complete, it gets merged back into ```develop```. Features should never interact directly with ```main```. 
