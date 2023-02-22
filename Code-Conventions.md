@@ -214,8 +214,8 @@ The words variable and property may be used interchangeably.
 ## Variable Naming
 ### Nouns
 All non-boolean variable names must be clear, unambiguous, and descriptive nouns.
-### case
-All variables use PascalCase unless marked as private which use camelCase.
+### Case
+All variables use camelCase unless marked as private which use PascalCase.
 Use PascalCase for abbreviations of 4 characters or more (3 chars are both uppercase).
 ### Considered Context
 All variable names must not be redundant with their context as all variable references in the class will always have context.
