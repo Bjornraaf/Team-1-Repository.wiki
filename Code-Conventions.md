@@ -261,7 +261,7 @@ for (var i = 0; i < bountyHunterFleets.Length; ++i) {};
 Do not use var when the type is not apparent from the right side of the assignment. Example
 ```int var4 = ExampleClass.ResultSoFar();```
 
-Private Variables Private variables should have a prefix with a underscore _myVariable and use camelCase.
+Private Variables Private variables should have a prefix with an underscore _myVariable and use camelCase.
 <br>
 
 Unless it is known that a variable should only be accessed within the class it is defined and never a child class, do not mark variables as private. Until variables are able to be marked protected, reserve private for when you absolutely know you want to restrict child class usage.
