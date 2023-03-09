@@ -2,8 +2,7 @@
 
 ## Inleiding
 Dit document beschrijft het functioneel ontwerp voor de game "BosBeesjes". De input van voor het ontwerp is
-aangedragen door het projectteam.   
-Waarom dit document? Om te voorkomen dat er interpretatie problemen
+aangedragen door het projectteam. Waarom dit document? Om te voorkomen dat er interpretatie problemen
 ontstaan. Uitgangspunt hierbij is de bezoeker. Op basis van een functioneel ontwerp kan een programmeur
 direct gaan ontwikkelen. 
 
