@@ -1,11 +1,8 @@
 # Technisch Ontwerp
 Ons technisch design bestaat uit beschrijvende teksten en ondersteunende images, schetsen of (UML)diagrammen waarop wij de verschillende technische oplossingen uitlegt. Het doel van dit project is het creëren van meerdere Augmented Reality (AR) games voor Android-gebruikers. Het spel moet gebruikmaken van de AR-functionaliteit op mobiele apparaten, moet worden ontwikkeld in Unity & maakt gebruik van GPS voor User Location.
 
-Minimum requirements: 
-* Telefoon met AR & GPS capability.
-
 ## Release
-Voor de klant wordt er een apparte map aan .zip file aan gemaakt met alle files die hun nodig hebben voor het gebruik en desnoods het Uploaden naar de playstore. Zoals een .ABB file, .zip file met alles symbols/images en een APK file.
+Voor de klant wordt er een apparte map aan .zip file aan gemaakt met alle files die hun nodig hebben voor het gebruik en desnoods het Uploaden naar de playstore. Zoals een .ABB file, .zip file met alles symbols/images en een APK file. Ook wordt er hierbij een document bijgeleverd over hoe je een game op de playstore krijgt.
 
 ## GPS System
 
@@ -22,3 +19,22 @@ De ```UpdatePosition()``` methode bevat failsafes die ervoor zorgen dat de locat
 De ```SetLocation()``` methode wordt gebruikt om de positie van de speler in de virtuele omgeving te bepalen. De GPS-coördinaten van de speler worden omgezet in Vector2 objecten, en vervolgens wordt de ```FakeCurrentPosition``` bepaald aan de hand van de initiële locatie en de huidige locatie van de speler, met behulp van de ```Scale``` variabele. Tot slot wordt de ```transform.position``` van het ```GameObject``` waarop het script is bevestigd, ingesteld op de virtuele locatie van de speler.
 
 In de ```Update()``` methode wordt de ```UpdatePosition()``` methode opgeroepen om de locatiegegevens te actualiseren.
+
+```mermaid
+---
+title: GPS System
+---
+classDiagram
+    class GPSSystem
+    GPSSystem : +Vector2 RealInit
+    GPSSystem : +Vector2 RealCurrentPostion
+    GPSSystem : +Vector2 FakeCurrentPostion
+    GPSSystem : +float Scale
+    GPSSystem : +bool isFakingLocation
+    GPSSystem : +Text FailedText
+    GPSSystem : +Text PositionText
+    GPSSystem : +Start()
+    GPSSystem : +UpdatePosition()
+    GPSSystem : +SetLocation(float latitude, float longitude)
+    GPSSystem : +Update()
+```
