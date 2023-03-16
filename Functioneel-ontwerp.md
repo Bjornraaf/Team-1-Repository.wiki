@@ -7,9 +7,15 @@ ontstaan. Uitgangspunt hierbij is de bezoeker. Op basis van een functioneel ontw
 direct gaan ontwikkelen. 
 
 ## Doelgroep
-De primaire doelgroep zijn dus kinderen van 3 tot 12 jaar. Deze doel groep vindt het lastig on zich tijdens lange wandelingen niet te vervelen, daarom willen we dus met deze game hun vermaken. De secundaire doelgroep zijn de (groot)ouders van deze kinderen. Om er voor te zorgen dat de ouders zich niet buitengesloten voelen en goed op hun kinderen kunnen letten, focussen wij ook op manieren waarop we de (groot)ouders er bij kunnen betreken.
+Wat houdt ze bezig?
+Wat voor games vinden ze leuk?
+activytie diagram.
 
-## Doelen van het project
+De primaire doelgroep zijn dus kinderen van 3 tot 12 jaar. Deze doelgroep vindt het lastig om zich tijdens lange wandelingen niet te vervelen, daarom willen we dus met deze game hun vermaken. De secundaire doelgroep zijn de (groot)ouders van deze kinderen. Om er voor te zorgen dat de ouders zich niet buitengesloten voelen en goed op hun kinderen kunnen letten, focussen wij ook op manieren waarop we de (groot)ouders er bij kunnen betreken.
+
+## Gameplay
+introductie game.
+
 Het doel is dat de kinderen tijdens hun wandeling de cijfers van een cijferslot vinden om een ​​fysieke kist te openen en een beloning te verdienen, zoals snoep of speelgoed. Tijdens de wandeling moeten de kinderen voor elk cijfer een uitdaging uitvoeren en voltooien om een getal van de combinatie van het slot te verdienen. De uitdagingen worden op passende locaties geplaatst in overleg met de klant en worden op de navigatiekaart duidelijk aangegeven met pictogrammen. De kaart toont ook of een uitdaging is voltooid of niet en de behaalde cijfers zijn zichtbaar op het navigatiescherm. Om vier cijfers van het slot te vinden, moeten er minimaal twee verschillende uitdagingen (minigames) worden gespeeld. Het is mogelijk om dezelfde uitdagingen te herhalen om de speler de kans te geven om alle cijfers te vinden.
 
 Bosbeestje moet dan dus ook aan de volgende eisen voldoen:
