@@ -1,5 +1,4 @@
 
 ## Trello Link
 
-Link naar trello voor ons project:
-https://trello.com/b/TVUZbahU/proefexamengame
+[Link](https://trello.com/b/TVUZbahU/proefexamengame) naar trello voor ons project.
