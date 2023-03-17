@@ -11,7 +11,7 @@ Zet hier de notulen van alle:
 Daily Stand up
 ***
 
-**3/17/23 - Do**
+**17/3/23 - Do**
 
 Presentatie, Oplevering & Sprintreview
 
@@ -31,7 +31,8 @@ Stand Ups
 * ^
 * Tycho:
 * ^
-**3/16/23 - Do**
+
+**16/3/23 - Do**
 
 Briefing 2 klanten 10:00 
 
@@ -52,7 +53,7 @@ Stand Ups
 * Tycho:
 * Bloempje afmaken & dingen netjes zetten voor oplevering
 
-**3/15/23 - Wo**
+**15/3/23 - Wo**
 
 Stand Ups
 
@@ -71,7 +72,7 @@ Stand Ups
 * Tycho:
 * Bloem in unity zetten en animeren en werken aan nog een bloem
 
-**3/14/23 - Di**
+**14/3/23 - Di**
 
 Stand Ups
 * Bjorn:
@@ -89,7 +90,7 @@ Stand Ups
 * Tycho:
 * Ik ga verder met bloempjes voor de bee game - Nederlands herexamen
 
-**3/13/23 - Mo**
+**13/3/23 - Mo**
 
 Stand Ups
 * Bjorn:
@@ -107,7 +108,7 @@ Stand Ups
 * Tycho:
 * Werken aan meer assets voor Bee game & wat ik totnu toe al heb geimplement kan krijgen
 
-**3/10/23 - Vr**
+**10/3/23 - Vr**
 
 Stand Ups
 * Bjorn:
@@ -122,11 +123,10 @@ Stand Ups
 * engels examen en urenverantwoording voor de gemiste stage uren invullen
 * Nacef:
 * Ik ga wat stenen en een weevil modellen
+* Tycho:
+* Ziek thuis*
 
-Tycho:
-*Ziek thuis*
-
-**9/3/23 - Vr**
+**10/3/23 - Vr**
 
 **Stand Ups**
 * . Bjorn: *Ziek thuis* - play test build maken en play store documentatie schrijven
