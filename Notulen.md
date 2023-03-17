@@ -11,6 +11,121 @@ Zet hier de notulen van alle:
 Daily Stand up
 ***
 
+**3/17/23 - Do**
+
+Presentatie, Oplevering & Sprintreview
+
+Stand Ups
+
+* Bjorn:
+* ^
+* Brandon:
+* ^
+* Patryk:
+* ^
+* Roos:
+* ^
+* Ties:
+* ^
+* Nacef:
+* ^
+* Tycho:
+* ^
+**3/16/23 - Do**
+
+Briefing 2 klanten 10:00 
+
+Stand Ups
+
+* Bjorn:
+* Werken aan documentatie Gps, functioneel/technisch ontwerp & de GitHub readme.
+* Brandon:
+* mijn art dingen voor morgen renderen en voorbereiden om te kunnen inleveren
+* Patryk:
+* Werken aan docu voor compass en de worm game
+* Roos:
+* Ik ga ook mn dingen klaar maken voor inleveren
+* Ties:
+* bee game afmaken en catching game random maken
+* Nacef:
+* Dingen inleveren in presentatie maken
+* Tycho:
+* Bloempje afmaken & dingen netjes zetten voor oplevering
+
+**3/15/23 - Wo**
+
+Stand Ups
+
+* Bjorn:
+* Functioneel ontwerp afmaken en beginnen met GPS documentatie.
+* Brandon:
+* Potjes tweaken en nog andere dingen als die nog nodig zijn
+* Patryk:
+* Code conventions afmaken en dan pull request en starten aan compass documentatie and all that
+* Roos:
+* map afmaken
+* Ties:
+* ik ga verder met de flower growing system
+* Nacef:
+* weevil texturen en misch animeren
+* Tycho:
+* Bloem in unity zetten en animeren en werken aan nog een bloem
+
+**3/14/23 - Di**
+
+Stand Ups
+* Bjorn:
+* Verder met map data behouden en functioneel en technisch document schrijven.
+* Brandon:
+* Kben nog onderweg naar huis maar ik ga: Verder met die potten van gister en nog andere dingen als die nog nodig zijn - Nederlands herexamen
+* Patryk:
+* Ga vandaag de animaties/particles van nacef in de wormgame laten werken als je iets eet of raakt
+* Roos:
+* ik ga aan map ui dingetjes
+* Ties:
+* ik ga vandaag verder met de score script voor het groeien van de bloemen
+* Nacef:
+* ik ga verder met me weevil modellen
+* Tycho:
+* Ik ga verder met bloempjes voor de bee game - Nederlands herexamen
+
+**3/13/23 - Mo**
+
+Stand Ups
+* Bjorn:
+* Laatste paar dingen van de playtest build maken
+* Brandon:
+* *Thuiswerken* Plant potjes, bij in unity plaatsen
+* Patryk:
+* *Verslapen*
+* Roos:
+* *Ziek thuis*
+* Ties:
+* Score script voor bee game
+* Nacef:
+* General art pass over testbuild doen
+* Tycho:
+* Werken aan meer assets voor Bee game & wat ik totnu toe al heb geimplement kan krijgen
+
+**3/10/23 - Vr**
+
+Stand Ups
+* Bjorn:
+* *Ziek thuis* *play test build maken en play store documentatie schrijven
+* Brandon:
+* *Ziek thuis* 
+* Patryk:
+* Worm game testen en wat code conventions fixen
+* Roos:
+* ik ga een grotere worm bg maken en meer vfx maken (?)
+* Ties:
+* engels examen en urenverantwoording voor de gemiste stage uren invullen
+* Nacef:
+* Ik ga wat stenen en een weevil modellen
+
+Tycho:
+*Ziek thuis*
+
 **9/3/23 - Vr**
 
 **Stand Ups**
